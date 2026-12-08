@@ -11,7 +11,7 @@ export const Spanish = {
   hero: {
     name: "Jose Miguel Martinez Florimon",
     subtitle: [
-      "Mobile Tech Lead",
+      "Lead Mobile Developer",
       "React Native",
       "Desarrollador Móvil",
       "Front-End",
@@ -30,7 +30,7 @@ export const Spanish = {
     lastName: "Martínez",
     notes: {
       topLeft: [
-        "MOBILE TECH LEAD",
+        "LEAD MOBILE DEVELOPER",
         "REACT NATIVE · TYPESCRIPT",
         "+4 AÑOS EN PRODUCCIÓN",
         "LA ROMANA · REP. DOMINICANA",
@@ -51,7 +51,7 @@ export const Spanish = {
     summaryTitle: "En resumen",
     subtitle: "Acercade de mi y formas de contacto.",
     description:
-      "Mobile Tech Lead con React Native: llevo apps de punta a punta, desde la arquitectura hasta la publicación en App Store y Google Play.",
+      "Lead Mobile Developer con React Native: llevo apps de punta a punta, desde la arquitectura hasta la publicación en App Store y Google Play.",
     paragraphs: [
       "Trabajo sobre todo en móvil, con React Native y TypeScript. Lideré la arquitectura móvil de Lendy, una plataforma de préstamos con más de 10,000 descargas, y construí solo Vecinia, una plataforma para comunidades residenciales con dos apps publicadas en App Store y Google Play.",
       "Hoy lidero el frontend en Medycore: la migración de una aplicación web en producción a React Native, el design system y los estándares de code review de un equipo de cuatro desarrolladores.",
@@ -172,11 +172,11 @@ export const Spanish = {
   // encabezado de sección se optimizan para cosas distintas, y mezclarlos
   // termina con uno de los dos mal.
   seo: {
-    jobTitle: "Mobile Tech Lead · React Native",
+    jobTitle: "Lead Mobile Developer · React Native",
     home: {
-      title: "Jose Martinez — Mobile Tech Lead · React Native",
+      title: "Jose Martinez — Lead Mobile Developer · React Native",
       description:
-        "Portfolio de Jose Martinez, Mobile Tech Lead desde La Romana, República Dominicana. Apps con React Native publicadas en App Store y Google Play, y proyectos web con React y Next.js.",
+        "Portfolio de Jose Martinez, Lead Mobile Developer desde La Romana, República Dominicana. Apps con React Native publicadas en App Store y Google Play, y proyectos web con React y Next.js.",
     },
     projects: {
       title: "Proyectos — Jose Martinez",
